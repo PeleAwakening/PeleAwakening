@@ -117,7 +117,7 @@ Then:
 
 ## MVP scope
 
-- Morning Tai Chi: $10 online or $15 at class. Evening Tai Chi: $25 online or $30 at class. The booking form shows the $5 per person saved by paying online; **Free (Age 60+)** on Wednesday and Friday mornings.
+- Yang Practice (Wed & Fri mornings): $10 online or $15 at class. Chen Practice (Thu & Sat mornings): $15 online or $20 at class. Evening Tai Chi: $25 online or $30 at class. The booking form shows the $5 per person saved by paying online; **Free (Age 60+)** on Wednesday and Friday mornings.
 - Weather cancellations are handled by an admin: cancel the session, then *Move* each booking (the payment carries over) or refund it.
 - `/reservation/` is the single "Book Now" entry point: Tai Chi → `/schedule/`; Therapy & Bodywork → Contact form; Signature Experiences → the existing interest form. No therapy booking yet.
 - Memberships/passes tables exist but are not exposed anywhere. `submit-inquiry` is deployed but the Contact page is unchanged and does not call it yet.
